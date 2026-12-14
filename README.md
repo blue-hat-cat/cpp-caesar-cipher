@@ -16,7 +16,7 @@ There aren't any features yet - just the main with the main-menu
 
 ## 💡 FEATURES
 Implemented Features:
-
+- main menu with user choice
 
 
 Roadmap:
@@ -46,6 +46,16 @@ With your favourite C++ compiler (I use g++)
 
 ### 3) Run
 
+
+---
+
+## ✍️ DEV-LOG
+Date is giving in format YYYY-MM-DD
+**2026-12-04**
+- made main menu with feature choice between first two features (not implemented yet)
+  - learning: parse string to int
+- created repo and wrote README.md
+  - definitely need a git command cheat sheet
 
 ---
 
