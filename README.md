@@ -51,6 +51,7 @@ With your favourite C++ compiler (I use g++)
 
 ## ✍️ DEV-LOG
 Date is giving in format YYYY-MM-DD
+
 **2026-12-04**
 - made main menu with feature choice between first two features (not implemented yet)
   - learning: parse string to int
@@ -61,6 +62,11 @@ Date is giving in format YYYY-MM-DD
 - made the first two options for encoding/decoding
   - noticed they're basically the same thing with the letters moving in different directions
 - will try to split it up in multiple files next, main is becoming too long
+
+- split the main up in multiple files
+  - name "simpleMethod" not really nice, will think of something else
+  - finally understood (kinda) how the header-thing works
+- got some simple oop working, not much different from Java up to now, but have to look into destructors
 ---
 
 ## 🔧 TOOLS
