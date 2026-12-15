@@ -5,8 +5,9 @@
 
 void welcome();
 int userChoice();
-void encode_init();
+void init(int variant);
 void encode(std::string& message, int key);
+void decode(std::string& message, int key);
 
 int main()
 {
@@ -24,10 +25,11 @@ int main()
 		{
 			case 1:
 			std::cout << "you wanna encode!" << std::endl;
-			encode_init();
+			init(1);
 			break;
 			case 2:	
 			std::cout << "you wanna decode!" << std::endl;
+			init(2);
 			break;
 			default:
 			std::cout << "Wait... That wasn't even an option!";
@@ -68,13 +70,13 @@ int userChoice(){
 	return choice;
 }
 
-void encode_init(){
+void init(int variant){
 	std::string message;
 	std::string key_s;
 	int key{};
-	std::cout << "What message do you want to encode?" << std::endl;
+	std::cout << "What is your message?" << std::endl;
 	std::getline(std::cin, message);
-	std::cout << "What do you want the key to be?" << std::endl;
+	std::cout << "What is your key?" << std::endl;
 	while(true){
 		std::getline(std::cin, key_s);
 		auto [ptr, ec] = std::from_chars(key_s.data(), key_s.data()+key_s.size(), key);
@@ -86,8 +88,13 @@ void encode_init(){
 			break;
 		}
 	}
-	encode(message, key);
-	std::cout << "Your encryption is:\n" << message << std::endl;
+	if(variant == 1)
+	{
+		encode(message, key);
+	}else if(variant == 2){
+		decode(message, key);
+	}
+	std::cout << "Your message is:\n" << message << std::endl;
 	
 }
 
@@ -104,4 +111,19 @@ void encode(std::string& message, int key){
 		}
 		key--; 
 	}
+}
+
+void decode(std::string& message, int key){
+	while(key > 0){
+			for(int i = 0; i < message.length(); i++){
+				if((message[i] > 65 && message[i] <= 90) || (message[i] > 97 && message[i] <= 122)) {
+					message[i]--;
+				}else if(message[i] == 65){
+					message[i] = 90;
+				}else if(message[i] == 97){
+					message[i] = 122;
+				}
+			}
+			key--; 
+		}
 }
