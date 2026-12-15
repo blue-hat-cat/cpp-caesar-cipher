@@ -1,29 +1,29 @@
 # 🔒 CAESAR CIPHER TOOL
 A small terminal-based tool made to play around with caesar cipher, written in c++.
 
-This tool, as of now, lets you do nothing except access the main menu, as I only just started making it.
+This tool, as of now, lets you encode and decode messages you type into the terminal with a given shift value.
 
-This repo was created as a learning project to practice C++ fundamentals (input, output, functions, typecast etc)
+This repo was created as a learning project to practice C++ fundamentals (input, output, functions, casting etc)
 
 ---
 
 ## ▶️ STATUS
 ▶️ Working on it
 
-There aren't any features yet - just the main with the main-menu
+Right now, the most basic version of encoding/decoding is implemented.
 
 ---
 
 ## 💡 FEATURES
-Implemented Features:
+**Implemented Features:**
 - main menu with user choice
+- encode/decode with typed message and given shift value
 
+**Currently working on:**
+- splitting code into multiple files for a cleaner main
+-  encode and decode from and to a file with a given shift value.
 
-Roadmap:
-- **Encode and Decode with given shift value** - the most easy implementation. It will ask for
-  a message and a key and encode/decode according to it
-- **Encode and Decode from a file** - enables the user to give the tool a file it will use to encode/decode
-  still with a given key
+**Roadmap:**
 - **Histogram** - will show a "graphic" depiction of the frequency of a letter plus the number of occurences
 - **Decode with most probable key** - using the letter frequency distribution, the tool will output a
   decoded message
@@ -57,6 +57,10 @@ Date is giving in format YYYY-MM-DD
 - created repo and wrote README.md
   - definitely need a git command cheat sheet
 
+**2026-12-14 and 12-15**
+- made the first two options for encoding/decoding
+  - noticed they're basically the same thing with the letters moving in different directions
+- will try to split it up in multiple files next, main is becoming too long
 ---
 
 ## 🔧 TOOLS
